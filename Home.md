@@ -1,6 +1,11 @@
 # Bem-vindo(a)!
 Esta é a wiki do projeto Viajato, parte dos critérios de avaliação da disciplina "Qualidade de Software" da Universidade Federal do Rio de Janeiro em 2018.1.
 
+# Membros da Equipe:
+* Carlos Eduardo Marciano
+* Eduardo Fernando Araújo
+* Lucas Barcellos
+
 # Documentação
 * [Documento de Visão](https://drive.google.com/open?id=1EXLdtjdrO0gYjvneh7c-hqSjHkkh01Jb)
 * [Documento de Casos de Uso](https://drive.google.com/open?id=1a2APN9foxdAr3PKKIWoIeJ32JZgFW0QQ)
