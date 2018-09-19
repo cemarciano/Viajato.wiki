@@ -6,3 +6,4 @@ Esta é a wiki do projeto Viajato, parte dos critérios de avaliação da discip
 * [Documento de Casos de Uso](https://drive.google.com/open?id=1a2APN9foxdAr3PKKIWoIeJ32JZgFW0QQ)
 * [Relatório de Reunião](https://drive.google.com/open?id=1FRdlqMlS8KiaZrZQXXwwPjNDfgmtYntI)
 * [Plano de Teste](https://drive.google.com/open?id=14TYLGIA_R6wJ2dGo5BT3kE2hPWXEfzyu)
+* [Diagrama JDL](https://raw.githubusercontent.com/carloseduardov8/Viajato/master/Artefatos/jhipster-jdl.png)
