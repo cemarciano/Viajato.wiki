@@ -3,8 +3,8 @@ Esta é a wiki do projeto Viajato, parte dos critérios de avaliação da discip
 
 # Membros da Equipe:
 * Carlos Eduardo Marciano
-* Eduardo Fernando Araújo
-* Lucas Barcellos
+* Eduardo Fernando Araujo
+* Lucas Barcellos Oliveira
 
 # Documentação
 * [Documento de Visão](https://drive.google.com/open?id=1EXLdtjdrO0gYjvneh7c-hqSjHkkh01Jb)
