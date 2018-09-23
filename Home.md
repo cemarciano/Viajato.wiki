@@ -12,3 +12,4 @@ Esta é a wiki do projeto Viajato, parte dos critérios de avaliação da discip
 * [Relatório de Reunião](https://drive.google.com/open?id=1FRdlqMlS8KiaZrZQXXwwPjNDfgmtYntI)
 * [Plano de Teste](https://drive.google.com/open?id=14TYLGIA_R6wJ2dGo5BT3kE2hPWXEfzyu)
 * [Diagrama JDL](https://raw.githubusercontent.com/carloseduardov8/Viajato/master/Artefatos/jhipster-jdl.png)
+* [Análise do Processo SCRUB](https://github.com/carloseduardov8/Viajato/blob/master/Artefatos/Motiva%C3%A7%C3%A3o%20do%20Projeto.pdf)
