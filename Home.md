@@ -15,3 +15,4 @@ Esta é a wiki do projeto Viajato, parte dos critérios de avaliação da discip
 * [Análise do Processo SCRUB](https://github.com/carloseduardov8/Viajato/blob/master/Artefatos/Motiva%C3%A7%C3%A3o%20do%20Projeto.pdf)
 * [Descrição JDL](https://github.com/carloseduardov8/Viajato/blob/master/Artefatos/jhipster-jdl.jh)
 * [Resultados dos Testes de Sistema](https://github.com/carloseduardov8/Viajato/raw/master/Artefatos/TST-SISTEMA-VIAJATO-19112018.xlsx)
+* [Melhorias do Processo SCRUB considerando níveis de maturidade F e G do MPS.BR](https://github.com/carloseduardov8/Viajato/raw/master/Artefatos/MPS.pdf)
