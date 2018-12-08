@@ -16,3 +16,4 @@ Esta é a wiki do projeto Viajato, parte dos critérios de avaliação da discip
 * [Descrição JDL](https://github.com/carloseduardov8/Viajato/blob/master/Artefatos/jhipster-jdl.jh)
 * [Resultados dos Testes de Sistema](https://github.com/carloseduardov8/Viajato/raw/master/Artefatos/TST-SISTEMA-VIAJATO-19112018.xlsx)
 * [Melhorias do Processo SCRUB considerando níveis de maturidade F e G do MPS.BR](https://github.com/carloseduardov8/Viajato/raw/master/Artefatos/MPS.pdf)
+* [Deploy na plataforma Heroku](https://jet-link.herokuapp.com/)
